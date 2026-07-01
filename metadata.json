@@ -1,0 +1,6 @@
+{
+  "name": "NexFLY Immigration",
+  "description": "Premium, modern immigration and visa consultancy website for NexFLY with elite-tier client conversion tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
